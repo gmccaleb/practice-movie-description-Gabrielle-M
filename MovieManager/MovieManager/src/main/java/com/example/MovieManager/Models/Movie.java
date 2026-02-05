@@ -5,11 +5,15 @@ public class Movie {
     private String title;
     private int rating;
     private String description;
+    private String comments;
+    private String suggestions;
 
-    public Movie(String title, int rating, String description){
+    public Movie(String title, int rating, String description, String comments, String suggestions){
         this.title = title;
         this.rating = rating;
         this.description = description;
+        this.comments = comments;
+        this.suggestions = suggestions;
     }
 
     public String getTitle() {
@@ -34,5 +38,21 @@ public class Movie {
 
     public void setDescription(String description) {
         this.description = description;
+    }
+
+    public String getComments() {
+        return comments;
+    }
+
+    public void setComments(String comments) {
+        this.comments = comments;
+    }
+
+    public String getSuggestions() {
+        return suggestions;
+    }
+
+    public void setSuggestions(String suggestions) {
+        this.suggestions = suggestions;
     }
 }
